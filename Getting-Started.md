@@ -1,4 +1,4 @@
-# Programs to use
+# Programs needed
 To make a mod you will need all of these
 * a pixel-art editing program (eg. Aseprite, paint.net)
 * a text editor (notepad++, VS Code)
