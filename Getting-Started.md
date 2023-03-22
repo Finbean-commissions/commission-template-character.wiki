@@ -1,3 +1,9 @@
+# Programs to use
+To make a mod you will need all of these
+* a pixel-art editing program (eg. Aseprite, paint.net)
+* a text editor (notepad++, VS Code)
+* the .anm2 editor (found in `\The Binding of Isaac Rebirth\tools\IsaacAnimationEditor\`
+
 # Files
 In the template are many, many files. I will go through these now
 * content/ - if you want to add your own content (characters in this context!) to the game, you will have to modify the files in this folder.
