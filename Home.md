@@ -1,2 +1,2 @@
-# Welcome to the commission-template-character wiki!
+# Homepage
 This is the step-by-step tutorial for using this template, aimed at beginners.
