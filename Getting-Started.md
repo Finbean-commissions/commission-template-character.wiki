@@ -10,4 +10,4 @@ In the template are many, many files. I will go through these now
 * resources/ - if you want to add textures/graphics to the game, you will have to modify/add files in this folder's respective sub-folders.
 * luarc.json - all the functions and definitions are stored here, making it work with VS Code.
 * main.lua - this is where all the coding stuff goes, probably the messiest file you will find here.
-* metadata.xml- this is where all the extra information is stored such as the mod's name, description and version.
+* metadata.xml - this is where all the extra information is stored such as the mod's name, description and version.
