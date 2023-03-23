@@ -95,4 +95,4 @@ Replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDC
 
 5. replace every instance of `One` and `Two` in all the files inside `/resources/gfx/` and its subfolders to your characters and tainted characters name, you know the drill!
 
-Now you can move on to the next step, Changing your characters attributes!
+Now you can move on to the next step, [Changing Character Attributes](https://github.com/Finbean-commissions/commission-template-character/wiki/Changing-Character-Attributes)!
