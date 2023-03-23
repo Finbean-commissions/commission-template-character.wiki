@@ -40,11 +40,48 @@ hidden | bool | True = the character won't appear in the selection screen
 # main.lua
 This is where all the starting stats can be changed.
 ```lua
+---@param name string
+---@param isTainted boolean
+---@param speed number
+---@param tears number
+---@param damage number
+---@param range number
+---@param shotspeed number
+---@param luck number
+---@param tearcolor Color
+---@param flying boolean
+---@param tearflag TearFlags
+---@return table
+local function characterStats(name, isTainted, speed, tears, damage, range, shotspeed, luck, tearcolor, flying, tearflag) -- This is the function used to determine the stats of your character, you can simply leave it as you will use it later!
+	local character = { -- these stats are added to Isaac's base stats.
+		NAME = name,
+		ID = Isaac.GetPlayerTypeByName(name, isTainted), -- string, boolean
+		Costume_ID = Isaac.GetCostumeIdByPath("gfx/characters/"..name.."-head.anm2"),
+		Stats = {
+			SPEED = speed, -- number
+			FIREDELAY = tears, -- number
+			DAMAGE = damage, -- number
+			RANGE = range, -- number
+			SHOTSPEED = shotspeed, -- number
+			LUCK = luck, -- number
+			TEARCOLOR = tearcolor, -- Color
+			FLYING = flying, -- boolean
+			TEARFLAG = tearflag, -- TearFlags
+		},
+	}
+	return character
+end
+```
+This function is the function adding the character's name and stats to the `main.lua` file.
+
+```lua
 mod.Test = characterStats(NAME, isTainted, SPEED, FIREDELAY, DAMAGE, RANGE, SHOTSPEED, LUCK, TEARCOLOR, FLYING, TEARFLAG)
 ```
 These are the arguments in order that you must put in to change the stats, _**the stats you input are ADDED to ISAAC'S base stats!!!**_
 
-The code below will add a character named "Kelsey", she is a tainted character who starts with 2.00 speed, 4.73 tears, 5.50 damage and black tears which always slow enemies!
 ```lua
 mod.Kelsey_Stats = characterStats("Kelsey", true, 1, 2, 2, 0, 0, 0, Color(0,0,0,1,0,0,0), false, TearFlags.TEAR_SLOWING)
 ```
+The code above will add a character named "Kelsey", she is a tainted character who starts with 2.00 speed, 4.73 tears, 5.50 damage and black tears which always slow enemies!
+
+Finally, make sure your characters names are the same everywhere else! (including all `.xml`s, `.anm2`s and `.lua`s!
