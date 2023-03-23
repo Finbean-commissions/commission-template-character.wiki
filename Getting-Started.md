@@ -24,7 +24,7 @@ local mod = RegisterMod("YOURMOD", 1)
 ```
 replacing `YOURMOD` with whatever you want your mod to be called.
 
-Now rename _ALL_ instances of the name `One` with whatever you want your character to be called. You can do quickly this by pressing `ctrl+f` on your keyboard and navigating your programs find and replace features.
+Now rename _ALL_ instances of the name `mod.One` and `mod.Two` with whatever you want your character to be called, such as `mod.Bean` or `mod.Stanley`. You can do all of them quickly this by pressing `ctrl+f` on your keyboard and navigating your programs find and replace text features.
 
 Then do the same for your tainted character (who is currently named `Two`) rename _ALL_ instances of the name `Two` with whatever you want your tainted character to be called.
 
