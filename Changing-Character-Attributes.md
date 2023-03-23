@@ -21,7 +21,7 @@ trinket | int | Starting trinket ID
 costume | int |  
 costumeSuffix | string | Equal to the suffix of a directory to use for character-specific costumes. For example, The Forgotten's costumeSuffix is _forgotten, which means that his corresponding directory is located at C:\Program Files (x86)\Steam\steamapps\common\The Binding of Isaac Rebirth\resources-dlc3\gfx\characters\costumes_forgotten.
 bombs | int | Starting bombs
-keys | coins | Starting keys
+keys | int| Starting keys
 coins | int | Starting coins
 card | int | Starting card ID
 pill | int |  
