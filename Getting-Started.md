@@ -25,8 +25,15 @@ local mod = RegisterMod("YOURMOD", 1)
 replacing `YOURMOD` with whatever you want your mod to be called.
 
 Now rename _ALL_ instances of the stat table `mod.One_Stats` with whatever you want your character to be called, such as `mod.Bean_Stats` or `mod.Stanley_Stats`. You can do all of them quickly this by pressing `ctrl+f` on your keyboard and navigating your programs find and replace text features.
+```lua
+mod.One_Stats = characterStats("One_Stats", false, 0, 0, 0, 0, 0, 0, Color(1,1,1,1,0,0,0), false, TearFlags.TEAR_NORMAL)
+```
+
 
 Then do the same for your tainted character's stat table (who is currently named `mod.Two_Stats`) rename _ALL_ instances of the stat table `mod.Two_Stats` with whatever you want your tainted character to be called.
+```lua
+mod.Two_Stats = characterStats("Two_Stats", true, 0, 0, 0, 0, 0, 0, Color(1,1,1,1,0,0,0), false, TearFlags.TEAR_NORMAL)
+```
 
 
 2. in`/content/costumes.xml` rename 
