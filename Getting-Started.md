@@ -24,9 +24,9 @@ local mod = RegisterMod("YOURMOD", 1)
 ```
 replacing `YOURMOD` with whatever you want your mod to be called.
 
-Now rename _ALL_ instances of the name `mod.One` and `mod.Two` with whatever you want your character to be called, such as `mod.Bean` or `mod.Stanley`. You can do all of them quickly this by pressing `ctrl+f` on your keyboard and navigating your programs find and replace text features.
+Now rename _ALL_ instances of the stat table `mod.One` with whatever you want your character to be called, such as `mod.Bean` or `mod.Stanley`. You can do all of them quickly this by pressing `ctrl+f` on your keyboard and navigating your programs find and replace text features.
 
-Then do the same for your tainted character (who is currently named `Two`) rename _ALL_ instances of the name `Two` with whatever you want your tainted character to be called.
+Then do the same for your tainted character's stat table (who is currently named `mod.Two`) rename _ALL_ instances of the stat table `mod.Two` with whatever you want your tainted character to be called.
 
 
 2. in`/content/costumes.xml` rename 
@@ -81,6 +81,6 @@ Replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDC
 
 `One` to whatever your characters name is and rename `Two` to whatever your tainted characters name is. Again, their names must be the same as the ones you gave them in `main.lua`.
 
-5. replace every instance of `One` and `Two` in `/resources/gfx/` and its subfolders to your characters and tainted characters name, you know the drill!
+5. replace every instance of `One` and `Two` in all the files inside `/resources/gfx/` and its subfolders to your characters and tainted characters name, you know the drill!
 
 Now you can move on to the next step, Changing your characters attributes!
