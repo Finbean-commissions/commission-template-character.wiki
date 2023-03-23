@@ -14,7 +14,7 @@ In the template are many, many files. I will go through these now
 
 # Name editing
 If you want your mod to work properly with other mods that also use this template, you will have to rename a couple of things.
-1. in`main.lua` AND `es-functions.lua` rename 
+1. in`main.lua` rename 
 ```lua
 local mod = RegisterMod("Commission Template - Character + Tainted", 1)
 ```
