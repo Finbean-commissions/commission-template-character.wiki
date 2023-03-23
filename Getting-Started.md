@@ -11,3 +11,36 @@ In the template are many, many files. I will go through these now
 * luarc.json - all the functions and definitions are stored here, making it work with VS Code.
 * main.lua - this is where all the coding stuff goes, probably the messiest file you will find here.
 * metadata.xml - this is where all the extra information is stored such as the mod's name, description and version.
+
+# Name editing
+If you want your mod to work properly with other mods that also use this template, you will have to rename a couple of things.
+1. in`main.lua` rename 
+```lua
+local mod = RegisterMod("Commission Template - Character + Tainted", 1)
+```
+to
+```lua
+local mod = RegisterMod("YOURMOD", 1)
+```
+replacing `YOURMOD` with whatever you want your mod to be called.
+
+Now rename _ALL_ instances of the name `One` with whatever you want your character to be called. You can do quickly this by pressing `ctrl+f` on your keyboard and navigating your programs find and replace features.
+
+Then do the same for your tainted character (who is currently named `Two`) rename _ALL_ instances of the name `Two` with whatever you want your tainted character to be called.
+
+
+2. in`/content/costumes.xml` rename 
+```xml
+<costumes anm2root="gfx/characters/">
+	<costume anm2path="One-head.anm2" type="none"/>
+	<costume anm2path="Two-head.anm2" type="none"/>
+</costumes>
+```
+to
+```xml
+<costumes anm2root="gfx/characters/">
+	<costume anm2path="YOURCHARACTER-head.anm2" type="none"/>
+	<costume anm2path="YOURTAINTEDCHARACTER-head.anm2" type="none"/>
+</costumes>
+```
+replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDCHARACTER` with your tainted characters name. These costumes will later be used as a head overlay for their respective characters.
