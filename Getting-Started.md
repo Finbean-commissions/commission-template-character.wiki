@@ -75,6 +75,12 @@ to
 ```
 Check [players.xml in the lua docs](https://wofsauge.github.io/IsaacDocs/rep/xml/players.html?h=players) for information on what attributes you can set for your characters, like starting with soul hearts, items, keys and more!
 
-Replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDCHARACTER` with your tainted characters name. Their names must be the same as the ones you gave them in `main.lua`. You must also replace `NUMBER` with the amount of red health you want to give the character on start.
+Replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDCHARACTER` with your tainted characters name. Their names must be the same as the ones you gave them in `main.lua`. You must also replace `NUMBER` with the amount of red health you want to give the character on start and replace `TEXT` with your characters birthright description.
 
-4. in`/content/gfx/charactermenu.anm2` rename `One` to whatever your characters name is and rename `Two` to whatever your tainted characters name is. Again, their names must be the same as the ones you gave them in `main.lua`.
+4. in `/content/gfx/charactermenu.anm2`, `/content/gfx/charactermenualt.anm2`, `/content/gfx/characterportraits.anm2`, `/content/gfx/characterportraitsalt.anm2` and `/content/gfx/coop menu.anm2` rename
+
+`One` to whatever your characters name is and rename `Two` to whatever your tainted characters name is. Again, their names must be the same as the ones you gave them in `main.lua`.
+
+5. replace every instance of `One` and `Two` in `/resources/gfx/characters/` and its subfolders to your characters and tainted characters name, you know the drill!
+
+Now you can move on to the next step, Changing your characters attributes!
