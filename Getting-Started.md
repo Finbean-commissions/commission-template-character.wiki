@@ -24,9 +24,9 @@ local mod = RegisterMod("YOURMOD", 1)
 ```
 replacing `YOURMOD` with whatever you want your mod to be called.
 
-Now rename _ALL_ instances of the stat table `mod.One` with whatever you want your character to be called, such as `mod.Bean` or `mod.Stanley`. You can do all of them quickly this by pressing `ctrl+f` on your keyboard and navigating your programs find and replace text features.
+Now rename _ALL_ instances of the stat table `mod.One_Stats` with whatever you want your character to be called, such as `mod.Bean_Stats` or `mod.Stanley_Stats`. You can do all of them quickly this by pressing `ctrl+f` on your keyboard and navigating your programs find and replace text features.
 
-Then do the same for your tainted character's stat table (who is currently named `mod.Two`) rename _ALL_ instances of the stat table `mod.Two` with whatever you want your tainted character to be called.
+Then do the same for your tainted character's stat table (who is currently named `mod.Two_Stats`) rename _ALL_ instances of the stat table `mod.Two_Stats` with whatever you want your tainted character to be called.
 
 
 2. in`/content/costumes.xml` rename 
