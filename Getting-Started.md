@@ -43,4 +43,36 @@ to
 	<costume anm2path="YOURTAINTEDCHARACTER-head.anm2" type="none"/>
 </costumes>
 ```
-replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDCHARACTER` with your tainted characters name. These costumes will later be used as a head overlay for their respective characters.
+Check [costumes.xml](https://wofsauge.github.io/IsaacDocs/rep/xml/costumes2.html?h=costumes) for more information.
+
+replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDCHARACTER` with your tainted characters name. These costumes will later be used as a head overlay for their respective characters. Their names must be the same as the ones you gave them in `main.lua`.
+
+3. in`/content/players.xml` rename 
+```xml
+<players nameimageroot="gfx/ui/boss/" portraitroot="gfx/ui/stage/" root="gfx/characters/costumes/">
+	<player hp="6" bombs="1" name="One"
+	nameimage="One_nane_image.png" portrait="One_portrait_image.png" skin="One.png" skinColor="-1"
+	items="" birthright="???"
+	/>
+	<player hp="6" bombs="1" name="Two" bSkinParent="One"
+	nameimage="Two_nane_image.png" portrait="Two_portrait_image.png" skin="Two.png" skinColor="-1"
+	items="" birthright="???"
+	/>
+</players>
+```
+to
+```xml
+<players nameimageroot="gfx/ui/boss/" portraitroot="gfx/ui/stage/" root="gfx/characters/costumes/">
+	<player hp="NUMBER" name="YOURCHARACTER"
+	nameimage="YOURCHARACTER_nane_image.png" portrait="YOURCHARACTER_portrait_image.png" skin="YOURCHARACTER.png" skinColor="-1"
+	items="" birthright="TEXT"
+	/>
+	<player hp="NUMBER" name="YOURTAINTEDCHARACTER" bSkinParent="YOURCHARACTER"
+	nameimage="YOURTAINTEDCHARACTER_nane_image.png" portrait="YOURTAINTEDCHARACTER_portrait_image.png" skin="YOURTAINTEDCHARACTER.png" skinColor="-1"
+	items="" birthright="TEXT"
+	/>
+</players>
+```
+Check [players.xml](https://wofsauge.github.io/IsaacDocs/rep/xml/players.html?h=players) for information on what attributes you can set for your characters, like starting with soul hearts, items, keys and more!
+
+Replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDCHARACTER` with your tainted characters name. Their names must be the same as the ones you gave them in `main.lua`. You must also replace `NUMBER` with the amount of red health you want to give the character on start.
