@@ -81,6 +81,6 @@ Replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDC
 
 `One` to whatever your characters name is and rename `Two` to whatever your tainted characters name is. Again, their names must be the same as the ones you gave them in `main.lua`.
 
-5. replace every instance of `One` and `Two` in `/resources/gfx/characters/` and its subfolders to your characters and tainted characters name, you know the drill!
+5. replace every instance of `One` and `Two` in `/resources/gfx/` and its subfolders to your characters and tainted characters name, you know the drill!
 
 Now you can move on to the next step, Changing your characters attributes!
