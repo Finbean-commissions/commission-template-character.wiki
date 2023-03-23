@@ -43,7 +43,7 @@ to
 	<costume anm2path="YOURTAINTEDCHARACTER-head.anm2" type="none"/>
 </costumes>
 ```
-Check [costumes.xml](https://wofsauge.github.io/IsaacDocs/rep/xml/costumes2.html?h=costumes) for more information.
+Check [costumes.xml in the lua docs](https://wofsauge.github.io/IsaacDocs/rep/xml/costumes2.html?h=costumes) for more information.
 
 replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDCHARACTER` with your tainted characters name. These costumes will later be used as a head overlay for their respective characters. Their names must be the same as the ones you gave them in `main.lua`.
 
@@ -73,6 +73,8 @@ to
 	/>
 </players>
 ```
-Check [players.xml](https://wofsauge.github.io/IsaacDocs/rep/xml/players.html?h=players) for information on what attributes you can set for your characters, like starting with soul hearts, items, keys and more!
+Check [players.xml in the lua docs](https://wofsauge.github.io/IsaacDocs/rep/xml/players.html?h=players) for information on what attributes you can set for your characters, like starting with soul hearts, items, keys and more!
 
 Replacing `YOURCHARACTER` with your characters name, and replacing `YOURTAINTEDCHARACTER` with your tainted characters name. Their names must be the same as the ones you gave them in `main.lua`. You must also replace `NUMBER` with the amount of red health you want to give the character on start.
+
+4. in`/content/gfx/charactermenu.anm2` rename `One` to whatever your characters name is and rename `Two` to whatever your tainted characters name is. Again, their names must be the same as the ones you gave them in `main.lua`.
